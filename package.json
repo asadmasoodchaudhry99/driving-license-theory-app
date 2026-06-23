@@ -1,0 +1,23 @@
+{
+  "name": "driving-theory-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "German driving theory (TÜV/DEKRA) study app — questions, images and videos. Built on data from github.com/yowmamasita/driving-theory.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
